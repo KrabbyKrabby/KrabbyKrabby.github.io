@@ -6,7 +6,7 @@
     <title>Ittehad Saleh Chowdhury | Portfolio</title>
     <meta
       name="description"
-      content="Portfolio website for Ittehad Saleh Chowdhury, Lecturer and AI/ML Researcher."
+      content="Portfolio of Ittehad Saleh Chowdhury, Erasmus Mundus AI master’s student, researcher and software engineer."
     />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -34,7 +34,7 @@
           </button>
           <ul id="site-nav-list" class="site-nav__list">
             <li><a href="#about">About</a></li>
-            <li><a href="#research-interests">Research</a></li>
+            <li><a href="#publications">Research</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#projects">Projects</a></li>
@@ -48,28 +48,22 @@
       <section id="about" class="hero" aria-labelledby="hero-title">
         <div class="container hero__content">
           <div class="hero__text">
-            <p class="hero__kicker">Teacher · Software Engineer · Team Lead · AI/ML Researcher</p>
+            <p class="hero__kicker">AI Research · Reinforcement Learning · Software Engineering</p>
             <h1 id="hero-title">Ittehad Saleh Chowdhury</h1>
             <p class="hero__lead">
-              Full-Time Lecturer in Computer Science &amp; Engineering at BRAC
-              University. I combine academic research in AI/ML and edge computing
-              with hands-on engineering leadership to build systems that scale.
+              I’m an Erasmus Mundus Joint Master’s student in Artificial Intelligence (EMAI).
+              My research focuses on reinforcement learning, federated learning, and
+              the use of LLMs for planning and decision-making. Previously, I taught
+              computer science at BRAC University and led AI benchmarking and RLHF projects at Turing.
             </p>
             <div class="hero__actions">
               <a class="button button--primary" href="#contact">Get in touch</a>
               <a
                 class="button button--ghost"
-                href="assets/docs/Ittehad_Chowdhury_CV_Professional.pdf"
+                href="assets/docs/Ittehad_Chowdhury_Research_CV.pdf"
                 target="_blank"
                 rel="noopener"
-                >Professional Resume</a
-              >
-              <a
-                class="button button--ghost"
-                href="assets/docs/Ittehad_Chowdhury_CV_Academic_.pdf"
-                target="_blank"
-                rel="noopener"
-                >Academic CV</a
+                >Research CV</a
               >
             </div>
             <ul class="hero__meta" aria-label="Contact information">
@@ -95,7 +89,7 @@
                   href="https://www.bracu.ac.bd/about/people/ittehad-saleh-chowdhury"
                   target="_blank"
                   rel="noopener"
-                  >BRACU Faculty Profile</a
+                  >Former BRACU Faculty Profile</a
                 >
               </li>
             </ul>
@@ -109,16 +103,16 @@
               />
             </figure>
             <div class="hero__info">
-              <p class="hero__title">Lecturer · Software Engineer</p>
-              <p class="hero__subtitle">BSc in Computer Science &amp; Engineering — University of Dhaka</p>
+              <p class="hero__title">EMAI Master’s Student · AI Researcher</p>
+              <p class="hero__subtitle">Erasmus Mundus Joint Master in Artificial Intelligence (2026–2028)</p>
               <div id="research-interests" class="hero__interests-block" aria-labelledby="hero-interests-heading">
                 <p id="hero-interests-heading" class="hero__interests-heading">Research interests</p>
                 <div class="hero__interests">
-                  <button type="button" class="hero__interest">Machine Learning</button>
-                  <button type="button" class="hero__interest">Artificial Intelligence</button>
+                  <button type="button" class="hero__interest">Reinforcement Learning</button>
+                  <button type="button" class="hero__interest">Federated Learning</button>
+                  <button type="button" class="hero__interest">LLMs for Planning</button>
+                  <button type="button" class="hero__interest">Multi-agent Systems</button>
                   <button type="button" class="hero__interest">Mobile &amp; Edge Computing</button>
-                  <button type="button" class="hero__interest">Networking</button>
-                  <button type="button" class="hero__interest">Deep Reinforcement Learning</button>
                 </div>
               </div>
             </div>
@@ -128,7 +122,31 @@
 
       <section id="publications" class="section">
         <div class="container">
-          <h2>Publication</h2>
+          <h2>Research &amp; Publications</h2>
+          <article class="publication">
+            <h3>Learning Corrections to LLM-Generated Heuristics for Classical Planning with Reinforcement Learning</h3>
+            <p class="publication__meta">Research project · Universitat Pompeu Fabra · 2026</p>
+            <p class="publication__authors">Medhi, A.; Chowdhury, I. S.; Coscolluela, J. F.; Mazzawi, S.; Farfan, S.</p>
+            <p class="publication__summary">
+              Combines LLM-generated domain-specific planning heuristics with learned RL corrections. A PyTorch
+              implementation compares different base heuristics across 10 PDDL domains and 330 trained networks.
+              Standard-task solve rates increased from 86–89% to 97–98%.
+            </p>
+            <a class="button button--ghost" href="https://drive.google.com/file/d/1xt1CHblj6gJWz-ENa_YZvQvGjepXoa8f/view?usp=drivesdk" target="_blank" rel="noopener">Report</a>
+            <a class="button button--ghost" href="https://drive.google.com/file/d/1006sBRhsaeSz2LOU2a3pXlTm1yyd7aAl/view?usp=drivesdk" target="_blank" rel="noopener">Poster</a>
+          </article>
+          <article class="publication">
+            <h3>From Full Observability to Uncertainty: Evaluating Reinforcement Learning for Glucose Control</h3>
+            <p class="publication__meta">Research project · Universitat Pompeu Fabra · 2026</p>
+            <p class="publication__authors">Farfan, S.; Chowdhury, I.; Coscolluela, J. F.</p>
+            <p class="publication__summary">
+              Studies how delayed insulin, partial observability and uncertain meal information affect reinforcement learning
+              for glucose control. Five simulated environments compare dynamic programming, tabular RL, PPO, DQN, A2C and
+              residual PPO against clinical-rule baselines. Residual PPO improved the simpler model but not the realistic patient
+              simulator.
+            </p>
+            <a class="button button--ghost" href="https://drive.google.com/file/d/1zJgeFWpygSfR22ZYIUDmC6m2Xwe8uUQR/view?usp=drivesdk" target="_blank" rel="noopener">Report</a>
+          </article>
           <article class="publication">
             <h3>
               Federated Deep Reinforcement Learning for Optimal Resource Allocation in Vehicular Edge Computing
@@ -140,8 +158,8 @@
               Ullah, R.; Chowdhury, I. S.; Razzaque, M. A.; Roy, P.; Hassan, M. M.
             </p>
             <p class="publication__summary">
-              We proposed a novel Federated Deep Reinforcement Learning algorithm that balances energy consumption,
-              latency, and global accuracy for vehicular edge computing while respecting data diversity.
+              DA-FeDRL uses TD3 and a per-device data-diversity score to optimise device selection and
+              resource allocation in vehicular edge computing under non-IID data, energy and latency constraints.
             </p>
             <a
               class="button button--ghost"
@@ -151,6 +169,14 @@
               aria-label="View publication on Springer Link"
               >Springer Link</a
             >
+          </article>
+          <article class="publication">
+            <h3>Data-Diversity-Aware Quantization for Semi-Synchronous Federated Deep Reinforcement Learning in Vehicular Edge Computing</h3>
+            <p class="publication__meta">Research manuscript</p>
+            <p class="publication__summary">
+              DQS-FeDRL combines TD3-based agents, data-diversity-aware quantization, Weibull-modelled client waiting times
+              and Beta-distribution reliability tracking for semi-synchronous federated learning.
+            </p>
           </article>
         </div>
       </section>
@@ -163,33 +189,33 @@
               <header>
                 <h3>Full-Time Lecturer (CSE)</h3>
                 <p class="timeline__org">BRAC University &mdash; Dhaka, Bangladesh</p>
-                <p class="timeline__date">June 2025 &mdash; Present</p>
+                <p class="timeline__date">June 2025 &mdash; August 2026</p>
               </header>
               <ul>
                 <li>
-                  Deliver courses on Data Structures &amp; Algorithms, Machine Learning, and Networking.
+                  Taught Artificial Intelligence, Machine Learning, Algorithms and Data Structures, and Numerical Methods.
                 </li>
                 <li>
-                  Coach competitive programming teams for the BRAC University
+                  Coached competitive programming teams for the BRAC University
                   Computer Club.
                 </li>
                 <li>
-                  Advance research across AI/ML, large language models, and edge
+                  Conducted research across AI/ML, large language models, and edge
                   computing while co-supervising undergraduate theses.
                 </li>
-                <li>Advise students on career planning and the evolving CS landscape.</li>
+                <li>Advised students on career planning and the evolving CS landscape.</li>
               </ul>
             </article>
 
             <article class="timeline__item">
               <header>
-                <h3>Lead Engineer</h3>
+                <h3>Lead Embedded Engineer</h3>
                 <p class="timeline__org">C&amp;E &mdash; Sylhet, Bangladesh</p>
-                <p class="timeline__date">June 2025 &mdash; September 2025</p>
+                <p class="timeline__date">January 2025 &mdash; June 2025</p>
               </header>
               <ul>
                 <li>
-                  Directed implementation of Laboratory Information Systems for advanced diagnostic labs.
+                  Led development and deployment of a Laboratory Information System in three diagnostic labs.
                 </li>
                 <li>
                   Scaled automation to process thousands of tests per day.
@@ -203,15 +229,15 @@
                 <p class="timeline__org">
                   Green University Research Group &mdash; Dhaka, Bangladesh
                 </p>
-                <p class="timeline__date">January 2024 &mdash; Present</p>
+                <p class="timeline__date">Research collaboration beginning January 2024</p>
               </header>
               <ul>
                 <li>
-                  Explore networking, mobile/edge computing, and machine learning
+                  Explored networking, mobile/edge computing, and machine learning
                   through collaborative research.
                 </li>
                 <li>
-                  Facilitate knowledge exchange via reading groups, seminars, and
+                  Facilitated knowledge exchange via reading groups, seminars, and
                   research forums.
                 </li>
               </ul>
@@ -219,20 +245,19 @@
 
             <article class="timeline__item">
               <header>
-                <h3>Team Lead</h3>
+                <h3>Team Lead — RLHF, Benchmarking &amp; Agentic AI</h3>
                 <p class="timeline__org">Turing (Contract) &mdash; Remote</p>
-                <p class="timeline__date">January 2024 &mdash; June 2025</p>
+                <p class="timeline__date">January 2024 &mdash; December 2025</p>
               </header>
               <ul>
                 <li>
-                  Led 35&ndash;40 developers delivering training data and
-                  infrastructure for frontier AI models.
+                  Led 40 developers working on data pipelines, benchmarking and RLHF workflows for frontier models.
                 </li>
                 <li>
-                  Built data pipelines that scaled to 150 developers while ensuring
-                  timely delivery to Frontier AI Labs.
+                  Led projects from task design to quality review, including a benchmark evaluating frontier LLMs on coding tasks.
+                  Helped scale the wider team from 0 to 150 developers.
                 </li>
-                <li>Maintained data quality as QA Automation Engineer.</li>
+                <li>Built Python QA automation that increased reviewer throughput by 25%; authored environment state spaces for AI-agent training.</li>
               </ul>
             </article>
 
@@ -276,10 +301,17 @@
           <h2>Education</h2>
           <div class="cards">
             <article class="card">
+              <h3>Erasmus Mundus Joint Master in Artificial Intelligence (EMAI)</h3>
+              <p>Universitat Pompeu Fabra · Sapienza University of Rome · University of Ljubljana</p>
+              <p class="card__meta">September 2026 &mdash; Present</p>
+              <p class="card__detail">Erasmus Mundus Scholarship (2026–2028)</p>
+              <p class="card__detail">Reinforcement Learning, Machine Learning, Autonomous Systems and Symbolic Reasoning</p>
+            </article>
+            <article class="card">
               <h3>University of Dhaka</h3>
               <p>BSc in Computer Science and Engineering</p>
-              <p class="card__meta">Jan 2020 &mdash; Dec 2024</p>
-              <p class="card__detail">CGPA 3.83/4.00 (Top 5% of class)</p>
+              <p class="card__meta">Jan 2020 &mdash; Mar 2025</p>
+              <p class="card__detail">CGPA 3.83/4.00 (3rd in class)</p>
               <p class="card__detail">Dean’s Award</p>
             </article>
             <article class="card">
@@ -326,6 +358,22 @@
         <div class="container">
           <h2>Selected Projects</h2>
           <div class="cards cards--projects">
+            <article class="card card--project">
+              <h3>Asian Pacmen</h3>
+              <p class="card__category">Multi-agent Planning</p>
+              <p>Competitive Pacman agents using width-based planning (IW(1)), HMM opponent tracking, A* search and defensive interception.</p>
+              <p class="card__meta">Python · Search · Planning</p>
+              <p class="card__detail">UPF Autonomous Systems · 2026</p>
+              <a class="card__link" href="https://github.com/fedcoscolluela/Asian-Pacmen" target="_blank" rel="noopener">View code</a>
+            </article>
+            <article class="card card--project">
+              <h3>EMAI Voyagers</h3>
+              <p class="card__category">NASA Space Apps Challenge</p>
+              <p>Interactive space-mission simulation involving engineering decisions and resource constraints. One of four winning teams out of 40 in Barcelona, qualifying for global judging.</p>
+              <p class="card__meta">Educational simulation · Team project</p>
+              <p class="card__detail">Regional winner · November 2026</p>
+              <a class="card__link" href="https://www.upf.edu/web/emai/home/-/asset_publisher/5sY4Fac9VVho/content/emai-fourth-cohort-students-win-top-honors-at-nasa-space-apps-physical-ai-hackathon-bilbao/maximized" target="_blank" rel="noopener">UPF announcement</a>
+            </article>
             <article class="card card--project">
               <h3>CO-LAB</h3>
               <p class="card__category">Web Application</p>
@@ -428,6 +476,16 @@
           <h2>Awards &amp; Recognition</h2>
           <div class="award-grid">
             <article class="award-card">
+              <h3>NASA Space Apps Challenge — Barcelona Regional Winner</h3>
+              <p>EMAI Voyagers qualified for global judging as one of four local winners out of 40 teams.</p>
+              <span class="award-meta">NASA Space Apps · 2026</span>
+            </article>
+            <article class="award-card">
+              <h3>Erasmus Mundus Scholarship</h3>
+              <p>Awarded for the Erasmus Mundus Joint Master in Artificial Intelligence.</p>
+              <span class="award-meta">EMAI · 2026–2028</span>
+            </article>
+            <article class="award-card">
               <h3>Dhaka University Dean’s Award</h3>
               <p>Outstanding academic performance in the undergraduate program.</p>
               <span class="award-meta">University of Dhaka · 2023</span>
@@ -490,6 +548,8 @@
                 <li>Spring Boot</li>
                 <li>PyTorch</li>
                 <li>Flower (flwr)</li>
+                <li>FastAPI</li>
+                <li>Gymnasium</li>
               </ul>
             </div>
             <div>
@@ -513,6 +573,8 @@
                 <li>Problem Solving &amp; Algorithms</li>
                 <li>AI/ML Research</li>
                 <li>Reinforcement Learning</li>
+                <li>LLM Evaluation &amp; RLHF</li>
+                <li>Federated Learning</li>
               </ul>
             </div>
           </div>
@@ -569,9 +631,8 @@
         <div class="container contact">
           <h2>Contact</h2>
           <p>
-            I’m always open to collaborations in AI/ML research, engineering
-            leadership, and high-impact software development. Reach out and let’s
-            build something meaningful.
+            I’m interested in research collaborations, internships and software engineering opportunities,
+            especially in reinforcement learning, planning and AI systems.
           </p>
           <div class="contact__grid">
             <div>
@@ -583,13 +644,13 @@
               <a href="tel:+8801911281538">+880 1911-281-538</a>
             </div>
             <div>
-              <h3>Location</h3>
-              <p>Dhaka, Bangladesh</p>
+              <h3>GitHub</h3>
+              <a href="https://github.com/KrabbyKrabby" target="_blank" rel="noopener">KrabbyKrabby</a>
             </div>
             <div>
               <h3>Curriculum Vitae</h3>
-              <a href="#main" onclick="document.getElementById('main').scrollIntoView({behavior: 'smooth'}); return false;"
-                >View CVs</a
+              <a href="assets/docs/Ittehad_Chowdhury_Research_CV.pdf" target="_blank" rel="noopener"
+                >View Research CV</a
               >
             </div>
           </div>
